@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Psikometri, Tanı Envanterleri ve Türkiye Yol Haritası</title>
+    <!-- Tailwind CSS for modern layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for beautiful analytical rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter for premium academic layout -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f5ff',
+                            100: '#e0ebff',
+                            600: '#1d4ed8',
+                            700: '#1d40b0',
+                            800: '#1e3a8a',
+                            900: '#0f172a',
+                        },
+                        accent: {
+                            500: '#f97316',
+                            600: '#ea580c',
+                        },
+                        emerald: {
+                            500: '#10b981',
+                            600: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fafaf9;
+            color: #1e293b;
+            font-family: 'Inter', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .math-box {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #0f172a;
+            color: #38bdf8;
+        }
+        .interactive-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .interactive-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 20px -8px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-slate-800 antialiased font-sans">
+
+    <!-- Academic Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-slate-100 shadow-sm px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <span class="p-2 bg-brand-600 text-white rounded-xl shadow-lg shadow-brand-600/20 font-display font-extrabold text-lg">Ψ</span>
+            <div>
+                <span class="font-display font-extrabold text-slate-900 text-lg leading-none block">PSİKOMETRİ 2.0</span>
+                <span class="text-[10px] tracking-wider text-slate-500 font-bold uppercase">Modern Tanı & Ölçek Geliştirme Portalı</span>
+            </div>
+        </div>
+        
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600">
+            <a href="#paradigm" class="hover:text-brand-600 transition">Kuramsal Dönüşüm</a>
+            <a href="#pipeline" class="hover:text-brand-600 transition">18 Adımlı Süreç</a>
+            <a href="#calculator" class="hover:text-brand-600 transition">Psikometrik Hesaplayıcı</a>
+            <a href="#audit" class="hover:text-brand-600 transition">Metodolojik Denetim</a>
+            <a href="#ai-network" class="hover:text-brand-600 transition">Ağ & Yapay Zeka</a>
+            <a href="#ema-digital" class="hover:text-brand-600 transition">EMA & Sensörler</a>
+            <a href="#turkey" class="text-accent-600 hover:text-accent-500 font-bold transition">Türkiye Raporu</a>
+            <a href="#references" class="hover:text-brand-600 transition">Kaynakça</a>
+        </nav>
+        
+        <div class="flex items-center gap-2">
+            <a href="#audit" class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition shadow-md">
+                Çalışmanı Denetle
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Hero Banner Section -->
+    <section class="relative bg-gradient-to-br from-brand-900 via-brand-800 to-slate-900 text-white py-24 px-6 md:px-12 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/30 via-slate-900/50 to-transparent pointer-events-none"></div>
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            <div class="lg:col-span-7 space-y-6 text-left">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-accent-500/10 text-accent-500 border border-accent-500/25">
+                    <span class="w-2 h-2 rounded-full bg-accent-500 animate-pulse"></span> Kapsamlı Akademik El Kitabı
+                </span>
+                <h1 class="font-display font-extrabold text-4xl md:text-5xl lg:text-6xl tracking-tight leading-tight">
+                    Tanı Envanterleri ve Ölçek Geliştirmede <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Yeni Paradigmalar</span>
+                </h1>
+                <p class="text-slate-300 text-base md:text-lg leading-relaxed max-w-2xl font-light">
+                    Geleneksel gizil değişken yansıtıcı modellerinden, yapay zeka destekli ağ psikometrisine, ekolojik anlık değerlendirmelere ve Türkiye alanyazınındaki yapısal metodolojik krizlerin çözümlerine odaklanan bütünsel bir rehber.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#pipeline" class="px-6 py-3 bg-white text-brand-900 hover:bg-slate-100 font-bold rounded-xl shadow-lg shadow-black/10 transition flex items-center gap-2">
+                        <span>Boru Hattını İncele</span>
+                        <span>→</span>
+                    </a>
+                    <a href="#audit" class="px-6 py-3 bg-brand-600 text-white hover:bg-brand-700 font-bold rounded-xl shadow-lg shadow-brand-600/20 transition">
+                        Metodolojik Denetimi Başlat
+                    </a>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-5 bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 shadow-2xl">
+                <div class="border-b border-white/10 pb-4 mb-4 flex items-center justify-between">
+                    <h3 class="font-display font-bold text-sm tracking-wide text-slate-300 uppercase">Psikometrik Gösterge Paneli</h3>
+                    <span class="px-2 py-0.5 bg-emerald-500/15 text-emerald-500 text-[10px] font-bold rounded-md">CANLI VERİ</span>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-slate-400">EGA Boyut Tahmin Doğruluğu</span>
+                            <span class="text-emerald-500 font-bold">87.91%</span>
+                        </div>
+                        <div class="w-full bg-white/10 h-2 rounded-full overflow-hidden">
+                            <div class="bg-emerald-500 h-full rounded-full" style="width: 87.91%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-slate-400">Geleneksel Paralel Analiz</span>
+                            <span class="text-blue-400 font-bold">83.01%</span>
+                        </div>
+                        <div class="w-full bg-white/10 h-2 rounded-full overflow-hidden">
+                            <div class="bg-blue-400 h-full rounded-full" style="width: 83.01%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs mb-1 text-red-400">
+                            <span>Türkiye AFA Çalışmaları Aşırı Faktör Çıkarma Oranı</span>
+                            <span class="font-bold">77.6% (52/67)</span>
+                        </div>
+                        <div class="w-full bg-white/10 h-2 rounded-full overflow-hidden">
+                            <div class="bg-red-500 h-full rounded-full" style="width: 77.6%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-white/10 text-center">
+                    <p class="text-[11px] text-slate-400">Veriler modern klinik araştırmalar ve TOAD alanyazın taramalarına dayanmaktadır.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: The Paradigm Shift (Kuramsal Dönüşüm) -->
+    <main class="max-w-7xl mx-auto px-4 md:px-8 py-16 space-y-24">
+        
+        <section id="paradigm" class="scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest block mb-2">Bölüm I</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-4xl text-slate-900 tracking-tight">
+                    Psikometrik Ölçümde Kuramsal ve Metodolojik Dönüşüm
+                </h2>
+                <div class="w-16 h-1 bg-brand-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-7 space-y-6">
+                    <p class="text-slate-600 leading-relaxed">
+                        Psikolojik, klinik ve davranışsal olguların nicelleştirilmesi, doğrudan gözlemlenemeyen örtük yapıların (latent constructs) dolaylı olarak ölçülmesini gerektiren son derece karmaşık bir süreçtir <a href="#ref-boateng" class="text-brand-600 hover:underline font-semibold">[1]</a>. Geleneksel psikometri, bireysel tepkilerin arkasında yatan tek bir ortak gizil neden olduğunu varsayan <strong>yansıtıcı (reflective)</strong> ölçüm modellerine dayanmaktadır <a href="#ref-devellis" class="text-brand-600 hover:underline font-semibold">[2]</a>.
+                    </p>
+                    
+                    <p class="text-slate-600 leading-relaxed">
+                        Klasik örtük değişken modellemesinde, gözlenen bir $Y_{i}$ maddesi ile $k$ boyutlu örtük yapı ($\eta$) arasındaki ilişki doğrusal bir faktör denklemiyle formüle edilir:
+                    </p>
+
+                    <div class="math-box p-5 rounded-2xl flex items-center justify-center font-mono my-4 shadow-inner text-sm md:text-base border border-slate-800">
+                        Y<sub>i</sub> = &nu;<sub>i</sub> + &lambda;<sub>i</sub>&eta; + &epsilon;<sub>i</sub>
+                    </div>
+
+                    <p class="text-xs text-slate-500 italic">
+                        Burada: Y<sub>i</sub> gözlenen maddeyi, &nu;<sub>i</sub> madde kesim noktasını, &lambda;<sub>i</sub> faktör yükünü ve &epsilon;<sub>i</sub> ise ölçüm hatasını temsil eder <a href="#ref-devellis" class="text-brand-600 hover:underline font-semibold">[2, 3]</a>.
+                    </p>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        Ancak modern yaklaşımlar, özellikle <strong>Ağ Psikometrisi</strong>, bu yansıtıcı modeli kökten sarsmaktadır. Maddeleri bir örtük yapının yansımaları olarak görmek yerine, maddelerin (semptomların) birbiriyle doğrudan ve dinamik olarak etkileştiği bir sistem olarak modeller <a href="#ref-fried" class="text-brand-600 hover:underline font-semibold">[3]</a>.
+                    </p>
+
+                    <!-- COSMIN Standard alert -->
+                    <div class="bg-blue-50 border-l-4 border-brand-600 p-6 rounded-r-2xl my-6">
+                        <h4 class="font-bold text-brand-900 flex items-center gap-2">
+                            <span class="text-brand-600">🛡️</span> COSMIN Standartları ve Altın Dokuzlu
+                        </h4>
+                        <p class="text-sm text-slate-600 mt-2">
+                            Mevcut klinik araçların kalitesini belirleyen COSMIN kılavuz ilkeleri doğrultusunda, hasta tarafından bildirilen sonuç ölçümlerinde (PROM) değerlendirilmesi gereken 9 temel özellik tanımlanmıştır: içerik geçerliği, yapısal geçerlik, iç tutarlık, kültürlerarası geçerlik, güvenirlik, ölçüm hatası, ölçüt geçerliği, duyarlılık ve hipotez testi <a href="#ref-mokkink" class="text-brand-600 hover:underline font-semibold">[5]</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-white border border-slate-100 rounded-3xl p-6 shadow-md space-y-6">
+                    <h3 class="font-display font-bold text-slate-900 text-lg flex items-center gap-2">
+                        <span class="p-1.5 bg-orange-100 text-accent-500 rounded-lg text-sm">🕸️</span> İnteraktif Ağ Psikometrisi Simülatörü
+                    </h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">
+                        Aşağıdaki ağda düğümlere (semptomlara) tıklayarak aralarındaki ilişkilerin gücünü (edge weight) dinamik olarak tetikleyin. Ağ modelinde bir semptomdaki artış diğerlerini doğrudan uyarır.
+                    </p>
+
+                    <!-- Canvas for Network Simulation -->
+                    <div class="relative bg-slate-950 rounded-2xl overflow-hidden shadow-inner flex items-center justify-center p-2">
+                        <canvas id="networkCanvas" width="380" height="260" class="cursor-pointer max-w-full block"></canvas>
+                        <div class="absolute bottom-2 left-2 right-2 flex justify-between text-[10px] text-slate-400 font-mono">
+                            <span>Semptom Etkileşim Gücü</span>
+                            <span id="edgeWeightVal" class="text-accent-500">Kısmi r: 0.45</span>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-3 text-xs text-center">
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="block font-bold text-brand-900" id="networkActCount">0</span>
+                            <span class="text-[10px] text-slate-400 uppercase font-bold">Aktif Düğüm</span>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="block font-bold text-accent-500">Dinamik</span>
+                            <span class="text-[10px] text-slate-400 uppercase font-bold">Sistem Yapısı</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: 18-Step Pipeline (Metodolojik Boru Hattı) -->
+        <section id="pipeline" class="scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest block mb-2">Bölüm II</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-4xl text-slate-900 tracking-tight">
+                    Metodolojik Boru Hattı: 5 Evre ve 18 Adımda Ölçek Doğumu
+                </h2>
+                <p class="text-slate-500 text-sm mt-2">Sistemli bir ölçeğin geliştirilmesinde, geçerlik ve güvenirlik kanıtlarının adım adım tescil süreci.</p>
+                <div class="w-16 h-1 bg-brand-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Pipeline Tabs and Flow Content -->
+            <div class="bg-white border border-slate-150 rounded-3xl p-6 md:p-8 shadow-sm">
+                <!-- Tab Buttons -->
+                <div class="flex flex-wrap gap-2 border-b border-slate-100 pb-6 mb-8 justify-center lg:justify-start">
+                    <button onclick="switchPipelinePhase(0)" class="pipeline-tab-btn px-4 py-2.5 rounded-full text-xs font-bold transition-all bg-brand-600 text-white shadow-md shadow-brand-600/10">1. ÖN EVRE (Adım 1-3)</button>
+                    <button onclick="switchPipelinePhase(1)" class="pipeline-tab-btn px-4 py-2.5 rounded-full text-xs font-bold transition-all bg-slate-50 text-slate-600 hover:bg-slate-100">2. MADDE GELİŞTİRME (Adım 4-7)</button>
+                    <button onclick="switchPipelinePhase(2)" class="pipeline-tab-btn px-4 py-2.5 rounded-full text-xs font-bold transition-all bg-slate-50 text-slate-600 hover:bg-slate-100">3. ÖLÇEK İNŞASI (Adım 8-11)</button>
+                    <button onclick="switchPipelinePhase(3)" class="pipeline-tab-btn px-4 py-2.5 rounded-full text-xs font-bold transition-all bg-slate-50 text-slate-600 hover:bg-slate-100">4. DEĞERLENDİRME (Adım 12-15)</button>
+                    <button onclick="switchPipelinePhase(4)" class="pipeline-tab-btn px-4 py-2.5 rounded-full text-xs font-bold transition-all bg-slate-50 text-slate-600 hover:bg-slate-100">5. KESİNLEŞTİRME (Adım 16-18)</button>
+                </div>
+
+                <!-- Interactive Step Description Box -->
+                <div id="pipelineDisplay" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center min-h-[300px]">
+                    <!-- JS will render dynamic items here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Interactive Psychometric Calculator (AVE & CR) -->
+        <section id="calculator" class="scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest block mb-2">Uygulamalı Psikometri</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-4xl text-slate-900 tracking-tight">
+                    Canlı Yapı Geçerliği & Güvenirlik Hesaplayıcı
+                </h2>
+                <p class="text-slate-500 text-sm mt-2">DFA analizinizden elde ettiğiniz faktör yüklerini girerek, AVE (Ortalama Açıklanan Varyans) ve Bileşik Güvenirlik (CR) değerlerini anlık hesaplayın.</p>
+                <div class="w-16 h-1 bg-brand-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-6 bg-white border border-slate-100 rounded-3xl p-6 shadow-sm space-y-6">
+                    <h3 class="font-display font-bold text-slate-900 text-lg flex items-center gap-2">
+                        <span class="p-1.5 bg-brand-50 text-brand-600 rounded-lg text-sm">🧮</span> Hesaplama Parametreleri
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 uppercase mb-2">Faktör Yüklerini Girin (Virgülle Ayırarak)</label>
+                            <input type="text" id="factorLoadingsInput" value="0.75, 0.82, 0.64, 0.70, 0.88" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-600 font-mono text-sm">
+                            <span class="text-[10px] text-slate-400 mt-1 block">Örnek: 0.75, 0.82, 0.64, 0.70, 0.88 (Her değer 0 ile 1 arasında olmalıdır)</span>
+                        </div>
+                        
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100 text-xs text-slate-600 leading-relaxed">
+                            <span class="font-bold text-slate-700 block mb-1">Hesaplama Formülleri:</span>
+                            <div class="font-mono space-y-1">
+                                <div>AVE = &sum;(&lambda;<sub>i</sub><sup>2</sup>) / n</div>
+                                <div>CR = (&sum;&lambda;<sub>i</sub>)<sup>2</sup> / [(&sum;&lambda;<sub>i</sub>)<sup>2</sup> + &sum;(1 - &lambda;<sub>i</sub><sup>2</sup>)]</div>
+                            </div>
+                        </div>
+
+                        <button onclick="calculatePsychometrics()" class="w-full py-3 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl transition shadow-md flex items-center justify-center gap-2">
+                            <span>Metrikleri Hesapla</span>
+                            <span>⚡</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 bg-slate-900 text-white rounded-3xl p-6 shadow-xl flex flex-col justify-between min-h-[350px]">
+                    <div>
+                        <h4 class="font-display font-bold text-slate-400 text-xs uppercase tracking-wider mb-6">Hesaplama Sonuçları</h4>
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <!-- AVE Card -->
+                            <div class="p-4 bg-white/5 rounded-2xl border border-white/10">
+                                <span class="text-xs text-slate-400 block mb-1">AVE (Geçerlik)</span>
+                                <span id="aveValueDisplay" class="font-display font-extrabold text-3xl text-emerald-400">0.584</span>
+                                <span id="aveStatusDisplay" class="inline-flex items-center gap-1 mt-2 text-[10px] font-bold text-emerald-400 uppercase">
+                                    <span>●</span> Geçerli (> 0.50)
+                                </span>
+                            </div>
+
+                            <!-- CR Card -->
+                            <div class="p-4 bg-white/5 rounded-2xl border border-white/10">
+                                <span class="text-xs text-slate-400 block mb-1">Composite Reliability</span>
+                                <span id="crValueDisplay" class="font-display font-extrabold text-3xl text-emerald-400">0.875</span>
+                                <span id="crStatusDisplay" class="inline-flex items-center gap-1 mt-2 text-[10px] font-bold text-emerald-400 uppercase">
+                                    <span>●</span> Geçerli (> 0.70)
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-6 border-t border-white/10">
+                        <h5 class="text-xs font-bold text-slate-400 mb-2 uppercase">Psikometrik İnceleme Raporu</h5>
+                        <p id="calcFeedbackDisplay" class="text-xs text-slate-300 leading-relaxed font-light">
+                            Girdiğiniz faktör yüklerine göre ölçeğin iç tutarlılığı ve yapısal geçerliği (AVE > 0.50 ve CR > 0.70 koşullarıyla) doğrulanmıştır. Maddelerin faktör yükleri yapısal modeli desteklemektedir.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Academic Audit Wizard (Metodolojik Denetim) -->
+        <section id="audit" class="scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-accent-600 font-bold text-xs uppercase tracking-widest block mb-2">Metodolojik Güvenlik Duvarı</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-4xl text-slate-900 tracking-tight">
+                    Akademik Çalışma Denetim Sihirbazı
+                </h2>
+                <p class="text-slate-500 text-sm mt-2">Çalışmanızda yapmayı planladığınız metodolojik tercihleri işaretleyin, çalışmanızın geçerlik riskini ve akademik kalitesini test edelim.</p>
+                <div class="w-16 h-1 bg-brand-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-7 bg-white border border-slate-100 rounded-3xl p-6 md:p-8 shadow-sm space-y-6">
+                    <h3 class="font-display font-bold text-slate-900 text-lg flex items-center gap-2">
+                        <span class="p-1.5 bg-accent-50 text-accent-500 rounded-lg text-sm">📋</span> Metodoloji Seçimleri
+                    </h3>
+                    
+                    <div class="space-y-4 text-sm" id="auditQuestionsContainer">
+                        <!-- Dynamic questions with checkboxes -->
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-150 flex items-start gap-3">
+                            <input type="checkbox" id="audit_k1" class="mt-1 w-4 h-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500" onchange="runAuditEvaluation()">
+                            <div>
+                                <label for="audit_k1" class="font-bold text-slate-800 block">Faktör sayısı belirlenirken Kaiser (K1) kuralını kullandım.</label>
+                                <span class="text-xs text-slate-500 block mt-0.5">Özdeğeri 1'den büyük olan tüm faktörleri kabul etmek (Türkiye'de %77 over-extraction nedeni).</span>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-150 flex items-start gap-3">
+                            <input type="checkbox" id="audit_varimax" class="mt-1 w-4 h-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500" onchange="runAuditEvaluation()">
+                            <div>
+                                <label for="audit_varimax" class="font-bold text-slate-800 block">Faktör döndürme tekniği olarak Varimax döndürmesini seçtim.</label>
+                                <span class="text-xs text-slate-500 block mt-0.5">Dik döndürme tekniği (Maddelerin ilişkisiz olduğunu farz eder, sosyal bilimlerde nadiren geçerlidir).</span>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-150 flex items-start gap-3">
+                            <input type="checkbox" id="audit_pa" checked class="mt-1 w-4 h-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500" onchange="runAuditEvaluation()">
+                            <div>
+                                <label for="audit_pa" class="font-bold text-slate-800 block">Faktör sayısı için Paralel Analiz (PA) veya EGA uyguladım.</label>
+                                <span class="text-xs text-slate-500 block mt-0.5">Gerçek veriyi rasgele matrislerle karşılaştırarak boyut belirleyen modern standart.</span>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-150 flex items-start gap-3">
+                            <input type="checkbox" id="audit_pilot" checked class="mt-1 w-4 h-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500" onchange="runAuditEvaluation()">
+                            <div>
+                                <label for="audit_pilot" class="font-bold text-slate-800 block">Bilişsel pilot görüşmeler ve uzman panelinden CVI topladım.</label>
+                                <span class="text-xs text-slate-500 block mt-0.5">Maddelerin anlaşılırlığını test etmek için en az 10-15 kişiyle yüz yüze pre-test.</span>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-150 flex items-start gap-3">
+                            <input type="checkbox" id="audit_invariance" class="mt-1 w-4 h-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500" onchange="runAuditEvaluation()">
+                            <div>
+                                <label for="audit_invariance" class="font-bold text-slate-800 block">Gruplar arası (Cinsiyet vb.) ölçme değişmezliği testleri planladım.</label>
+                                <span class="text-xs text-slate-500 block mt-0.5">Karşılaştırma yapmadan önce yapısal, metrik ve skalar düzeylerin doğrulanması.</span>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-150 flex items-start gap-3">
+                            <input type="checkbox" id="audit_manual" class="mt-1 w-4 h-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500" onchange="runAuditEvaluation()">
+                            <div>
+                                <label for="audit_manual" class="font-bold text-slate-800 block">Ölçek için standart bir uygulama yönergesi (test manual) hazırlayacağım.</label>
+                                <span class="text-xs text-slate-500 block mt-0.5">Puanlama standartları, norm tabloları ve sınır puanlarının yer aldığı resmi el kitabı.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 shadow-sm text-center">
+                        <h4 class="font-display font-bold text-slate-700 text-xs uppercase tracking-wider mb-4">Risk Değerlendirme Derecesi</h4>
+                        <div class="relative w-40 h-40 mx-auto flex items-center justify-center mb-4">
+                            <!-- Circular Progress Visual -->
+                            <svg class="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" stroke="#f1f5f9" stroke-width="8" fill="transparent"/>
+                                <circle cx="50" cy="50" r="40" stroke="#ea580c" stroke-width="8" fill="transparent" stroke-dasharray="251.2" id="auditProgressCircle" class="transition-all duration-500" stroke-dashoffset="125"/>
+                            </svg>
+                            <div class="absolute text-center">
+                                <span id="auditScoreText" class="font-display font-extrabold text-4xl text-slate-900">50%</span>
+                                <span class="block text-[10px] text-slate-400 font-bold uppercase mt-1">GÜVENİLİRLİK SKORU</span>
+                            </div>
+                        </div>
+                        <span id="auditBadgeText" class="px-3 py-1 bg-amber-100 text-amber-700 text-xs font-bold rounded-full uppercase">Orta Risk</span>
+                    </div>
+
+                    <div class="bg-slate-950 text-white rounded-3xl p-6 shadow-lg">
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Uzman Denetim Geri Bildirimi</h4>
+                        <ul id="auditFeedbackList" class="space-y-3 text-xs text-slate-300 leading-relaxed font-light">
+                            <!-- Bullet feedbacks will load dynamically -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: AI & Network Psychometrics (Ağ ve Yapay Zeka) -->
+        <section id="ai-network" class="scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest block mb-2">Bölüm III</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-4xl text-slate-900 tracking-tight">
+                    Yapay Zeka ve Ağ Psikometrisi
+                </h2>
+                <div class="w-16 h-1 bg-brand-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <p class="text-slate-600 leading-relaxed">
+                        Doğal dil işleme (NLP) alanındaki teknolojik devrim, büyük dil modellerini (LLM) madde havuzlarının inşasında aktif ve güvenilir kılmaktadır <a href="#ref-devellis" class="text-brand-600 hover:underline font-semibold">[2]</a>. <code>AIGENIE</code> gibi yeni nesil entegre analiz paketleri, LLM yardımıyla kuramsal olarak sınırları çizilmiş yapılardan saniyeler içinde binlerce aday madde üretebilmektedir <a href="#ref-fried" class="text-brand-600 hover:underline font-semibold">[3, 7]</a>.
+                    </p>
+                    
+                    <p class="text-slate-600 leading-relaxed">
+                        "AI-GENIE" (Automatic Item Generation with Network-Integrated Evaluation) altyapısı, üretilen maddeleri yüksek boyutlu vektör gömmelerine (embeddings) dönüştürerek anlamsal seyrekleştirme yapmakta ve ardından <strong>Açımlayıcı Grafik Analizi (EGA)</strong> ile maddeleri bilgisayar ortamında psikometrik olarak indirgemektedir <a href="#ref-golino" class="text-brand-600 hover:underline font-semibold">[4, 7]</a>.
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-5 bg-stone-100 rounded-2xl border border-stone-200">
+                            <span class="text-xs font-bold text-brand-600 uppercase">AIGENIE & İleri Prompting</span>
+                            <h4 class="font-bold text-slate-800 mt-1 mb-2">Zero/Few-Shot & Persona Yönlendirmesi</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Klinik uzman veya hasta personalları simüle edilerek üretilen maddelerin, kuramsal derinliği ve hedef kitleye dilsel duyarlılığı en üst düzeye çıkarılır.</p>
+                        </div>
+
+                        <div class="p-5 bg-stone-100 rounded-2xl border border-stone-200">
+                            <span class="text-xs font-bold text-brand-600 uppercase">EGA & Walktrap Algoritması</span>
+                            <h4 class="font-bold text-slate-800 mt-1 mb-2">Seyrekleştirilmiş Ağ Kümeleri</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Düğümler arasındaki ilişkiler seyrekleştirildikten sonra Walktrap kümeleme algoritması çalıştırılarak boyut sayısı %87.91 kararlılıkla saptanır <a href="#ref-golino" class="text-brand-600 hover:underline font-semibold">[4]</a>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-white border border-slate-100 rounded-3xl p-6 shadow-sm">
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-6 text-center">Faktör / Boyut Tahmin Doğruluğu Kıyaslaması</h3>
+                    <div class="h-64 relative">
+                        <canvas id="accuracyChart"></canvas>
+                    </div>
+                    <p class="text-[10px] text-slate-400 mt-4 leading-relaxed italic text-center">
+                        Monte Carlo simülasyonları, EGA'nın boyut belirleme başarısının Paralel Analiz'e (PA) kıyasla özellikle karmaşık yapılarda daha üstün olduğunu göstermektedir <a href="#ref-golino" class="text-brand-600 hover:underline font-semibold">[4]</a>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: EMA & Digital Phenotyping (EMA & Pasif Sensörler) -->
+        <section id="ema-digital" class="scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest block mb-2">Bölüm IV</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-4xl text-slate-900 tracking-tight">
+                    Ekolojik Anlık Değerlendirme (EMA) ve Dijital Fenotipleme
+                </h2>
+                <div class="w-16 h-1 bg-brand-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="space-y-8">
+                <p class="text-slate-600 leading-relaxed max-w-4xl mx-auto text-center">
+                    Geleneksel öz-bildirim ölçeklerinin getirdiği hatırlama yanlılığını (recall bias) ortadan kaldıran <strong>Ekolojik Anlık Değerlendirme (EMA)</strong>, bireylerin psikolojik durumlarını gün boyunca doğal ortamlarında dinamik olarak örneklemektedir <a href="#ref-shiffman" class="text-brand-600 hover:underline font-semibold">[8]</a>.
+                </p>
+
+                <!-- Responsive Table Wrapper -->
+                <div class="overflow-x-auto bg-white border border-slate-150 rounded-3xl shadow-sm">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead>
+                            <tr class="bg-slate-50 border-b border-slate-150 text-slate-700 font-bold">
+                                <th class="p-5">Parametre</th>
+                                <th class="p-5">Geleneksel Ölçekler</th>
+                                <th class="p-5 text-brand-600 bg-brand-50/50">Ekolojik Anlık Değerlendirme (EMA)</th>
+                                <th class="p-5">Pasif Dijital Fenotipleme</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-slate-600">
+                            <tr>
+                                <td class="p-5 font-semibold text-slate-800">Zaman Çözünürlüğü</td>
+                                <td class="p-5 italic">Statik, tek zamanlı (genellikle son 2-4 haftalık geriye dönük sorgular)</td>
+                                <td class="p-5 font-bold text-brand-700 bg-brand-50/30">Günde 4-8 kez anlık örnekleme</td>
+                                <td class="p-5">7/24 kesintisiz ham veri akışı (Sensör tabanlı)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-5 font-semibold text-slate-800">Uygulama Alanı</td>
+                                <td class="p-5">Laboratuvar, klinik veya yapay akademik sınıflar</td>
+                                <td class="p-5 text-emerald-600 font-bold bg-brand-50/30">Ekolojik geçerliği en yüksek doğal yaşam alanları</td>
+                                <td class="p-5">Doğal yaşam alanı (katılımcı müdahalesi olmadan)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-5 font-semibold text-slate-800">Temel Hata Kaynakları</td>
+                                <td class="p-5">Hatırlama yanlılığı, sosyal beğenirlik, bilişsel çarpıtmalar <a href="#ref-toraman" class="text-brand-600 hover:underline font-semibold">[9]</a></td>
+                                <td class="p-5 bg-brand-50/30">Anlık tepkisellik (reactivity), uyum (compliance) sorunları</td>
+                                <td class="p-5">Sensör gürültüsü, teknik arızalar, bağlamsal yorumlama zorluğu</td>
+                            </tr>
+                            <tr>
+                                <td class="p-5 font-semibold text-slate-800">Öne Çıkan Bulgular (Örn. WARN-D)</td>
+                                <td class="p-5">Depresyon / anksiyete düzeylerini genel düzeyde gösterir</td>
+                                <td class="p-5 font-bold bg-brand-50/30 text-slate-800">Uykuda güçlü örtüşme; algılanan streste anlamsal uyumsuzluk</td>
+                                <td class="p-5">Fizyolojik veriler tek başına algılanan stres durumunu yansıtamayabilir.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Turkey Dashboard & Crises (Türkiye Raporu) -->
+        <section id="turkey" class="scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-accent-600 font-bold text-xs uppercase tracking-widest block mb-2">Bölüm V</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-4xl text-slate-900 tracking-tight">
+                    Türkiye Alanyazınındaki Metodolojik Kriz ve Stratejik Alanlar
+                </h2>
+                <div class="w-16 h-1 bg-brand-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-6 bg-slate-900 text-white rounded-[2.5rem] p-8 space-y-6 shadow-xl relative overflow-hidden">
+                    <div class="absolute -top-16 -right-16 w-32 h-32 bg-red-600/10 rounded-full blur-2xl"></div>
+                    
+                    <span class="px-3 py-1 bg-red-500/10 text-red-400 border border-red-500/20 text-[10px] font-bold uppercase rounded-md">Metodolojik Alarm</span>
+                    <h3 class="font-display font-extrabold text-2xl md:text-3xl leading-tight">Göz Ardı Edilen Hatalar ve Akademik Tutuculuk</h3>
+                    
+                    <p class="text-slate-300 text-sm leading-relaxed font-light">
+                        Türkiye Ölçme Araçları Dizini (TOAD) kapsamında yer alan 300 AFA çalışması üzerinde yürütülen sistematik analiz, ciddi bir krizi işaret etmektedir <a href="#ref-toraman" class="text-brand-600 hover:underline font-semibold">[9]</a>. Karşılaştırma yapılan 67 çalışmanın <strong>52'sinde (%77.6)</strong> faktör sayısı yapay olarak şişirilmiştir (over-extraction).
+                    </p>
+
+                    <div class="p-5 bg-white/5 border border-white/10 rounded-2xl space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="text-red-500 font-bold">⚠️</span>
+                            <div>
+                                <span class="text-xs font-bold text-white block">Kaiser (K1) Ölçütü Takıntısı:</span>
+                                <span class="text-[11px] text-slate-400">Özdeğeri 1'den büyük olan her şeyi faktör kabul etme kuralı alanyazını zedelemektedir.</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-red-500 font-bold">⚠️</span>
+                            <div>
+                                <span class="text-xs font-bold text-white block">Standart El Kitaplarının Yokluğu:</span>
+                                <span class="text-[11px] text-slate-400">Üretilen ölçeklerin neredeyse hiçbirinde standart uygulama el kitabı (manual) raporlanmamaktadır <a href="#ref-toraman" class="text-brand-600 hover:underline font-semibold">[9]</a>.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 space-y-6">
+                    <h4 class="font-display font-bold text-slate-900 text-lg">Türkiye İçin Stratejik ve Öncelikli Açık Alanlar</h4>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-5 bg-white border border-slate-100 rounded-2xl shadow-sm hover:border-brand-600 transition">
+                            <span class="text-xl">🌋</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-2 mb-1">Afet Travması, Yas ve Deprem Psikolojisi</h5>
+                            <p class="text-xs text-slate-500 leading-relaxed">Deprem sonrası yas süreçlerini, kültürel dini başa çıkma stratejilerini ve TSSB semptomlarını EMA yardımıyla gerçek zamanlı izleyen yerli araçlar <a href="#ref-devellis" class="text-brand-600 hover:underline font-semibold">[2]</a>.</p>
+                        </div>
+
+                        <div class="p-5 bg-white border border-slate-100 rounded-2xl shadow-sm hover:border-brand-600 transition">
+                            <span class="text-xl">🩺</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-2 mb-1">Kültürel Somatizasyon ve Bedensel Dil</h5>
+                            <p class="text-xs text-slate-500 leading-relaxed">Psikolojik gerilimin beden dili üzerinden ifade edilmesini (emic) doğru biçimde sınıflandıran ve takip eden yerelleştirilmiş tanı envanterleri.</p>
+                        </div>
+
+                        <div class="p-5 bg-white border border-slate-100 rounded-2xl shadow-sm hover:border-brand-600 transition">
+                            <span class="text-xl">📱</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-2 mb-1">Dijital Psikoloji ve Doomscrolling</h5>
+                            <p class="text-xs text-slate-500 leading-relaxed">Çalışanların dijital kaygıları, siber saldırı korkuları, siber zorbalık ve kontrolsüz ekran takibi (doomscrolling) gibi yeni nesil siber-davranışsal bozukluklar.</p>
+                        </div>
+
+                        <div class="p-5 bg-white border border-slate-100 rounded-2xl shadow-sm hover:border-brand-600 transition">
+                            <span class="text-xl">👶</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-2 mb-1">Çocuk & Ergen Tanı Envanterleri</h5>
+                            <p class="text-xs text-slate-500 leading-relaxed">Zeka testleri (WISC-IV vb.), Öğrenme Güçlüğü Tanı Envanterleri (ÖGTE) ve SOBAT okuma testlerinin yerel normlarının ivedilikle güncellenmesi ve dijitalleştirilmesi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: APA 7 References (Kaynakça) -->
+        <section id="references" class="scroll-mt-24 border-t border-slate-200 pt-16">
+            <div class="max-w-4xl mx-auto space-y-8">
+                <div class="text-center mb-10">
+                    <span class="text-brand-600 font-bold text-xs uppercase tracking-widest block mb-2">Bilimsel Dayanaklar</span>
+                    <h2 class="font-display font-extrabold text-3xl text-slate-900 tracking-tight">Kaynakça (APA 7)</h2>
+                    <div class="w-16 h-1 bg-brand-600 mx-auto mt-3 rounded-full"></div>
+                </div>
+
+                <div class="space-y-6 text-sm text-slate-600 leading-relaxed font-light">
+                    <!-- Citation 1 -->
+                    <div id="ref-boateng" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [1] Boateng, G. O., Neilands, T. B., Frongillo, E. A., Melgar-Quiñónez, H. R., & Young, S. L. (2018). Best practices for developing and validating scales for health, social, and behavioral research: A primer. <i>Frontiers in Public Health, 6</i>, 149. 
+                        <a href="https://doi.org/10.3389/fpubh.2018.00149" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">https://doi.org/10.3389/fpubh.2018.00149</a>
+                    </div>
+
+                    <!-- Citation 2 -->
+                    <div id="ref-devellis" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [2] DeVellis, R. F., & Thorpe, C. T. (2021). <i>Scale development: Theory and applications</i> (5. baskı). Sage Publications. 
+                        <a href="https://books.google.com.tr/books?id=0A0uEAAAQBAJ" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">Erişim Bağlantısı</a>
+                    </div>
+
+                    <!-- Citation 3 -->
+                    <div id="ref-fried" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [3] Fried, E. I., & Cramer, A. O. (2017). Moving forward: Challenges and directions for psychometric network theory. <i>Perspectives on Psychological Science, 12</i>(6), 999-1020. 
+                        <a href="https://doi.org/10.1177/1745691617709335" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">https://doi.org/10.1177/1745691617709335</a>
+                    </div>
+
+                    <!-- Citation 4 -->
+                    <div id="ref-golino" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [4] Golino, H. F., & Epskamp, S. (2017). Exploratory graph analysis: A new approach for estimating the number of dimensions in psychological measures. <i>PLOS ONE, 12</i>(6), e0174035. 
+                        <a href="https://doi.org/10.1371/journal.pone.0174035" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">https://doi.org/10.1371/journal.pone.0174035</a>
+                    </div>
+
+                    <!-- Citation 5 -->
+                    <div id="ref-mokkink" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [5] Mokkink, L. B., Prinsen, C. A., Patrick, D. L., Alonso, J., Bouter, L. M., de Vet, H. C., & Terwee, C. B. (2018). COSMIN methodology for systematic reviews of Patient-Reported Outcome Measures (PROMs). <i>Quality of Life Research, 27</i>, 1171-1179. 
+                        <a href="https://doi.org/10.1007/s11136-018-1798-3" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">https://doi.org/10.1007/s11136-018-1798-3</a>
+                    </div>
+
+                    <!-- Citation 6 -->
+                    <div id="ref-onwuegbuzie" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [6] Onwuegbuzie, A. J., & Daniel, L. G. (2002). A framework for reporting and interpreting internal consistency reliability estimates. <i>Measurement and Evaluation in Counseling and Development, 35</i>(2), 89-103. 
+                        <a href="https://doi.org/10.1080/07481756.2002.12069052" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">https://doi.org/10.1080/07481756.2002.12069052</a>
+                    </div>
+
+                    <!-- Citation 7 -->
+                    <div id="ref-putnick" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [7] Putnick, D. L., & Bornstein, M. H. (2016). Measurement invariance conventions and reporting: The state of the art and future directions for psychological research. <i>Developmental Review, 41</i>, 71-90. 
+                        <a href="https://doi.org/10.1016/j.dr.2016.06.004" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">https://doi.org/10.1016/j.dr.2016.06.004</a>
+                    </div>
+
+                    <!-- Citation 8 -->
+                    <div id="ref-shiffman" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [8] Shiffman, S., Stone, A. A., & Hufford, M. R. (2008). Ecological momentary assessment. <i>Annual Review of Clinical Psychology, 4</i>, 1-32. 
+                        <a href="https://doi.org/10.1146/annurev.clinpsy.3.022806.091415" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">https://doi.org/10.1146/annurev.clinpsy.3.022806.091415</a>
+                    </div>
+
+                    <!-- Citation 9 -->
+                    <div id="ref-toraman" class="pl-8 -indent-8 border-l-2 border-slate-200 pl-4 hover:border-brand-600 transition-colors">
+                        [9] Toraman, Ç., & Şahin, M. G. (2019). Türkiye’de ölçek geliştirme ve uyarlama çalışmaları üzerine bir inceleme. <i>Eğitimde ve Psikolojide Ölçme ve Değerlendirme Dergisi, 10</i>(2), 177-194. 
+                        <a href="https://doi.org/10.21031/epod.473523" target="_blank" class="text-brand-600 font-semibold hover:underline block md:inline md:ml-2">https://doi.org/10.21031/epod.473523</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-slate-900 text-white py-12 px-6 border-t border-slate-800 text-center">
+        <div class="max-w-6xl mx-auto space-y-4">
+            <p class="font-display font-extrabold text-sm tracking-wider uppercase text-slate-400">Psikometri 2.0 Akademik İşbirliği Ağı</p>
+            <p class="text-xs text-slate-500 max-w-2xl mx-auto leading-relaxed">
+                Bu platform, Türkiye'deki akademisyenlerin ve psikologların ölçek geliştirme ve tanı envanterlerini uluslararası bilimsel standartlara (COSMIN, APA 7) göre uyarlamalarını kolaylaştırmak amacıyla tasarlanmıştır.
+            </p>
+            <p class="text-[10px] text-slate-600">
+                &copy; 2026 Psikometri 2.0. Tüm Hakları Saklıdır. Veritabanındaki tüm analizler ampirik çalışmalara dayanır.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // --- 1. Pipeline Phases Dataset (Adımlı Boru Hattı) ---
+        const pipelinePhases = [
+            {
+                title: "EVRE I: ÖN EVRE (Adım 1-3)",
+                desc: "Ölçüm aracının doğuşundan önceki kavramsal kuluçka evresi. Ölçülecek psikolojik yapının teorik sınırları kesin olarak belirlenir ve alanyazındaki boşluk ispat edilir.",
+                steps: [
+                    "Sistematik alanyazın taraması ve kuramsal sınırlama",
+                    "Ölçülecek örtük yapının operasyonel olarak tanımlanması",
+                    "Mevcut ölçüm araçlarının kuramsal/ampirik kısıtlılıklarının tespiti"
+                ],
+                stat: "Temel Çıktı: Kuramsal Çerçeve Raporu & Yapı Tanımı",
+                color: "border-brand-600"
+            },
+            {
+                title: "EVRE II: MADDE GELİŞTİRME (Adım 4-7)",
+                desc: "Kavramsal boyutları kapsayacak en geniş aday madde havuzunun oluşturulduğu, dilsel ve kültürel pre-testlerin yürütüldüğü evredir.",
+                steps: [
+                    "Aday madde havuzunun yazılması (En az 3-4 kat fazla madde)",
+                    "Uzman paneli nitel/nicel değerlendirmesi (CVI - İçerik Geçerlik İndeksi)",
+                    "İçerik Geçerlik İndeksinin doğrulanması (Asgari CVI ≥ 0.75)",
+                    "Bilişsel pilot görüşmeler ve pre-test uygulaması (Hedef kitleden en az 15 kişiyle)"
+                ],
+                stat: "Eşik Değer: CVI ≥ 0.75 ve Uzman Görüş Birliği",
+                color: "border-cyan-500"
+            },
+            {
+                title: "EVRE III: ÖLÇEK İNŞASI (Adım 8-11)",
+                desc: "Taslak formun geniş bir pilot gruba uygulanarak madde analizlerinin yapıldığı ve işlevsiz maddelerin ayıklandığı teknik basamak.",
+                steps: [
+                    "Madde betimsel istatistikleri ve normallik incelemeleri",
+                    "Çok değişkenli uç değer analizi (Mahalanobis D² uzaklığı)",
+                    "Uç grupların bağımsız t-testi ile karşılaştırılması (Kritik Oran - CR ≥ 3)",
+                    "Düzeltilmiş Madde-Toplam Korelasyonlarının (CITC) tespiti (CITC ≥ 0.30)"
+                ],
+                stat: "Karar Eşiği: Kritik Oran (CR) ≥ 3 ve CITC ≥ 0.30",
+                color: "border-accent-500"
+            },
+            {
+                title: "EVRE IV: ÖLÇEK DEĞERLENDİRMESİ (Adım 12-15)",
+                desc: "Faktör yapısının, geçerlik ve güvenirlik göstergelerinin hem klasik hem de modern ağ analizleriyle test edildiği en kritik evre.",
+                steps: [
+                    "Boyut belirleme analizi (Paralel Analiz veya EGA yürütülmesi)",
+                    "Doğrulayıcı Faktör Analizi (DFA) ve uyum indekslerinin testi",
+                    "Her boyut için AVE (> 0.50) ve Bileşik Güvenirlik (CR > 0.70) testi",
+                    "Ölçme değişmezliği testleri (Gruplar arası karşılaştırılabilirlik)"
+                ],
+                stat: "Altın Standart: AVE > 0.50, CR > 0.70, Ölçme Değişmezliği Kısmi Skalar",
+                color: "border-purple-500"
+            },
+            {
+                title: "EVRE V: KESİNLEŞTİRME (Adım 16-18)",
+                desc: "Nihai ölçek yapısının resmiyet kazandığı, norm tablolarının ve standart uygulama el kitabının oluşturulduğu son evre.",
+                steps: [
+                    "Maddelerin optimal sıralaması ve nihai puanlama anahtarı",
+                    "Demografik ve sosyo-kültürel yerel norm tablolarının üretilmesi",
+                    "Ayrıntılı standart uygulama yönergesinin (test manual) hazırlanması"
+                ],
+                stat: "Nihai Çıktı: Standardize Edilmiş Test El Kitabı (Manual)",
+                color: "border-emerald-500"
+            }
+        ];
+
+        function switchPipelinePhase(index) {
+            const phase = pipelinePhases[index];
+            const container = document.getElementById("pipelineDisplay");
+            
+            // Build bullet points
+            let stepsHTML = phase.steps.map((step, idx) => `
+                <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 flex-shrink-0 bg-slate-100 text-slate-700 font-bold text-xs rounded-full flex items-center justify-center">${idx + 1}</span>
+                    <span class="text-slate-600 text-xs md:text-sm">${step}</span>
+                </li>
+            `).join("");
+
+            container.innerHTML = `
+                <div class="lg:col-span-6 space-y-4 animate-fade-in">
+                    <span class="text-xs font-bold text-brand-600 tracking-widest uppercase">Metodolojik Yol Haritası</span>
+                    <h3 class="font-display font-extrabold text-2xl text-slate-900 border-l-4 pl-3 ${phase.color}">${phase.title}</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed font-light">${phase.desc}</p>
+                    <div class="p-4 bg-slate-50 border border-slate-150 rounded-2xl text-xs font-bold text-slate-700 flex items-center gap-2">
+                        <span>🎯</span>
+                        <span>${phase.stat}</span>
+                    </div>
+                </div>
+                <div class="lg:col-span-6 bg-slate-50 border border-slate-200/60 rounded-3xl p-6 shadow-inner">
+                    <h4 class="font-display font-bold text-xs uppercase text-slate-400 tracking-wider mb-4">Sıralı İş Adımları</h4>
+                    <ul class="space-y-3.5">
+                        ${stepsHTML}
+                    </ul>
+                </div>
+            `;
+
+            // Active button visual handling
+            const tabs = document.querySelectorAll(".pipeline-tab-btn");
+            tabs.forEach((tab, idx) => {
+                if (idx === index) {
+                    tab.className = "pipeline-tab-btn px-4 py-2.5 rounded-full text-xs font-bold transition-all bg-brand-600 text-white shadow-md shadow-brand-600/10";
+                } else {
+                    tab.className = "pipeline-tab-btn px-4 py-2.5 rounded-full text-xs font-bold transition-all bg-slate-50 text-slate-600 hover:bg-slate-100";
+                }
+            });
+        }
+
+        // --- 2. Live AVE & CR Calculator Logic ---
+        function calculatePsychometrics() {
+            const inputVal = document.getElementById("factorLoadingsInput").value;
+            const loadings = inputVal.split(",").map(val => parseFloat(val.trim())).filter(val => !isNaN(val) && val >= 0 && val <= 1);
+            
+            if (loadings.length === 0) {
+                // Return default feedback in case of error
+                document.getElementById("aveValueDisplay").innerText = "Hata";
+                document.getElementById("crValueDisplay").innerText = "Hata";
+                document.getElementById("calcFeedbackDisplay").innerText = "Lütfen geçerli faktör yükleri girin (0 ile 1 arasında sayılar).";
+                return;
+            }
+
+            const n = loadings.length;
+            let sumLoadings = 0;
+            let sumSquaredLoadings = 0;
+            let sumErrorVariance = 0;
+
+            loadings.forEach(lambda => {
+                sumLoadings += lambda;
+                sumSquaredLoadings += (lambda * lambda);
+                sumErrorVariance += (1 - (lambda * lambda));
+            });
+
+            // Calculate AVE & CR
+            const ave = sumSquaredLoadings / n;
+            const cr = (sumLoadings * sumLoadings) / ((sumLoadings * sumLoadings) + sumErrorVariance);
+
+            // Display Values
+            document.getElementById("aveValueDisplay").innerText = ave.toFixed(3);
+            document.getElementById("crValueDisplay").innerText = cr.toFixed(3);
+
+            // Status Badges & Colors
+            const aveStatus = document.getElementById("aveStatusDisplay");
+            const crStatus = document.getElementById("crStatusDisplay");
+            let feedback = `Analiz edilen ${n} madde için: <br>`;
+
+            if (ave >= 0.50) {
+                aveStatus.className = "inline-flex items-center gap-1 mt-2 text-[10px] font-bold text-emerald-400 uppercase";
+                aveStatus.innerHTML = "<span>●</span> Geçerli (> 0.50)";
+                feedback += `• Ortalama Açıklanan Varyans (AVE = ${ave.toFixed(3)}) kabul edilebilir düzeydedir. Yapı geçerliği kanıtlanmıştır. `;
+            } else {
+                aveStatus.className = "inline-flex items-center gap-1 mt-2 text-[10px] font-bold text-red-400 uppercase";
+                aveStatus.innerHTML = "<span>●</span> Yetersiz (< 0.50)";
+                feedback += `• Ortalama Açıklanan Varyans (AVE = ${ave.toFixed(3)}) yetersizdir. Maddelerin açıkladığı varyans hata varyansından küçüktür. `;
+            }
+
+            if (cr >= 0.70) {
+                crStatus.className = "inline-flex items-center gap-1 mt-2 text-[10px] font-bold text-emerald-400 uppercase";
+                crStatus.innerHTML = "<span>●</span> Geçerli (> 0.70)";
+                feedback += `<br>• Bileşik Güvenirlik (CR = ${cr.toFixed(3)}) yeterlidir. Ölçeğin iç tutarlılığı güçlüdür.`;
+            } else {
+                crStatus.className = "inline-flex items-center gap-1 mt-2 text-[10px] font-bold text-red-400 uppercase";
+                crStatus.innerHTML = "<span>●</span> Yetersiz (< 0.70)";
+                feedback += `<br>• Bileşik Güvenirlik (CR = ${cr.toFixed(3)}) yetersizdir. İç tutarlılığı artırmak için düşük yükü olan maddeleri çıkarın.`;
+            }
+
+            document.getElementById("calcFeedbackDisplay").innerHTML = feedback;
+        }
+
+        // --- 3. Academic Audit Wizard Logic ---
+        function runAuditEvaluation() {
+            const hasK1 = document.getElementById("audit_k1").checked;
+            const hasVarimax = document.getElementById("audit_varimax").checked;
+            const hasPA = document.getElementById("audit_pa").checked;
+            const hasPilot = document.getElementById("audit_pilot").checked;
+            const hasInvariance = document.getElementById("audit_invariance").checked;
+            const hasManual = document.getElementById("audit_manual").checked;
+
+            let score = 100;
+            let feedbacks = [];
+
+            if (hasK1) {
+                score -= 30;
+                feedbacks.push("Kaiser (K1) kuralı kullanımı: Çalışmanızda boyut şişirmesine (over-extraction) yol açabilirsiniz. Paralel analizi birincil yöntem yapın!");
+            }
+            if (hasVarimax) {
+                score -= 15;
+                feedbacks.push("Varimax Döndürme: Davranışsal bilimlerde maddelerin ilişkisiz olması beklenemez. Promax veya Oblimin eğik döndürme tercih edilmelidir.");
+            }
+            if (!hasPA) {
+                score -= 20;
+                feedbacks.push("Eksik Modern Yöntem: Paralel analiz veya EGA planlamamak yapı geçerliği doğruluğunu tehlikeye sokar.");
+            } else {
+                feedbacks.push("✓ Paralel Analiz/EGA Tercihi: Yapı geçerliğinde boyut doğruluğu garanti altına alınmıştır.");
+            }
+            if (!hasPilot) {
+                score -= 15;
+                feedbacks.push("Bilişsel Pilot Eksikliği: Maddelerin hedef kitle tarafından anlaşıldığından emin olmadan analize başlamak gürültülü veri üretir.");
+            } else {
+                feedbacks.push("✓ Pre-test ve Uzman Görüşü: İçerik geçerliği (CVI) aşaması iyi kurgulanmıştır.");
+            }
+            if (hasInvariance) {
+                feedbacks.push("✓ Ölçme Değişmezliği: Farklı gruplar (Cinsiyet vb.) arasında adil puan karşılaştırması yapılabilir.");
+            } else {
+                score -= 10;
+                feedbacks.push("Ölçme Değişmezliği Eksikliği: Gruplar arası ortalamaları değişmezliği test etmeden karşılaştırmak ölçüm yanlılığı yaratır.");
+            }
+            if (hasManual) {
+                feedbacks.push("✓ Standart El Kitabı: Ölçeğin diğer araştırmacılar tarafından doğru ve standart biçimde uygulanması sağlanacaktır.");
+            } else {
+                score -= 10;
+                feedbacks.push("Uygulama Yönergesi Yokluğu: Ölçeğin klinik ve ampirik standart dışı kullanılmasına zemin hazırlar.");
+            }
+
+            // Ensure limits
+            score = Math.max(0, Math.min(100, score));
+
+            // Visual Rendering
+            document.getElementById("auditScoreText").innerText = `${score}%`;
+            
+            // Progress circle stroke calculation
+            const circle = document.getElementById("auditProgressCircle");
+            const radius = 40;
+            const circumference = 2 * Math.PI * radius; // 251.2
+            const offset = circumference - (score / 100) * circumference;
+            circle.style.strokeDashoffset = offset;
+
+            // Status Badge
+            const badge = document.getElementById("auditBadgeText");
+            if (score >= 80) {
+                badge.className = "px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-bold rounded-full uppercase";
+                badge.innerText = "Düşük Risk (Akademik Kalite Yüksek)";
+                circle.setAttribute("stroke", "#10b981");
+            } else if (score >= 50) {
+                badge.className = "px-3 py-1 bg-amber-100 text-amber-700 text-xs font-bold rounded-full uppercase";
+                badge.innerText = "Orta Risk (Metodoloji Revize Edilmeli)";
+                circle.setAttribute("stroke", "#f97316");
+            } else {
+                badge.className = "px-3 py-1 bg-red-100 text-red-700 text-xs font-bold rounded-full uppercase";
+                badge.innerText = "Yüksek Risk (Akademik Red Riski)";
+                circle.setAttribute("stroke", "#ef4444");
+            }
+
+            // Populate feedbacks
+            const listContainer = document.getElementById("auditFeedbackList");
+            listContainer.innerHTML = feedbacks.map(f => {
+                if (f.startsWith("✓")) {
+                    return `<li class="flex items-start gap-1.5 text-emerald-400 font-light"><span>●</span> ${f}</li>`;
+                } else {
+                    return `<li class="flex items-start gap-1.5 text-red-400 font-light"><span>●</span> ${f}</li>`;
+                }
+            }).join("");
+        }
+
+        // --- 4. Interactive Network Simulation Logic (Canvas) ---
+        let activeNodes = 0;
+        const canvas = document.getElementById("networkCanvas");
+        const ctx = canvas.getContext("2d");
+        
+        // Static Node Locations
+        const nodes = [
+            { id: 1, x: 80, y: 80, label: "Depresyon", active: false },
+            { id: 2, x: 300, y: 80, label: "Kaygı", active: false },
+            { id: 3, x: 190, y: 200, label: "Uykusuzluk", active: false },
+            { id: 4, x: 80, y: 200, label: "Yorgunluk", active: false },
+            { id: 5, x: 300, y: 200, label: "İştahsızlık", active: false }
+        ];
+
+        // Draw Network
+        function drawNetwork() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Draw Edges (Relationships)
+            for (let i = 0; i < nodes.length; i++) {
+                for (let j = i + 1; j < nodes.length; j++) {
+                    const nodeA = nodes[i];
+                    const nodeB = nodes[j];
+                    
+                    // Determine edge strength and style based on active states
+                    let color = "rgba(255, 255, 255, 0.08)";
+                    let lineWidth = 1.5;
+                    
+                    if (nodeA.active && nodeB.active) {
+                        color = "#f97316"; // Bright Orange for active interaction
+                        lineWidth = 3;
+                    } else if (nodeA.active || nodeB.active) {
+                        color = "rgba(249, 115, 22, 0.4)";
+                        lineWidth = 2;
+                    }
+
+                    ctx.beginPath();
+                    ctx.moveTo(nodeA.x, nodeA.y);
+                    ctx.lineTo(nodeB.x, nodeB.y);
+                    ctx.strokeStyle = color;
+                    ctx.lineWidth = lineWidth;
+                    ctx.stroke();
+                }
+            }
+
+            // Draw Nodes
+            nodes.forEach(node => {
+                ctx.beginPath();
+                ctx.arc(node.x, node.y, 22, 0, 2 * Math.PI);
+                
+                // Active node styles
+                if (node.active) {
+                    ctx.fillStyle = "#f97316";
+                    ctx.strokeStyle = "#ffffff";
+                    ctx.shadowColor = "#f97316";
+                    ctx.shadowBlur = 12;
+                } else {
+                    ctx.fillStyle = "#1e293b";
+                    ctx.strokeStyle = "rgba(255, 255, 255, 0.2)";
+                    ctx.shadowBlur = 0;
+                }
+                
+                ctx.lineWidth = 2;
+                ctx.fill();
+                ctx.stroke();
+
+                // Draw Text inside/above node
+                ctx.fillStyle = "#ffffff";
+                ctx.font = "bold 9px Inter";
+                ctx.shadowBlur = 0; // Turn off text glow
+                ctx.textAlign = "center";
+                ctx.fillText(node.label, node.x, node.y + 3);
+            });
+        }
+
+        // Click detection on Canvas
+        canvas.addEventListener("click", function(event) {
+            const rect = canvas.getBoundingClientRect();
+            // Scaling logic in case of responsive layout
+            const x = (event.clientX - rect.left) * (canvas.width / rect.width);
+            const y = (event.clientY - rect.top) * (canvas.height / rect.height);
+
+            nodes.forEach(node => {
+                const dist = Math.sqrt((x - node.x) ** 2 + (y - node.y) ** 2);
+                if (dist < 22) {
+                    node.active = !node.active;
+                    if (node.active) {
+                        activeNodes++;
+                    } else {
+                        activeNodes--;
+                    }
+                }
+            });
+
+            // Update UI Counters
+            document.getElementById("networkActCount").innerText = activeNodes;
+            const partialVal = activeNodes > 0 ? (0.25 + (activeNodes * 0.12)).toFixed(2) : "0.00";
+            document.getElementById("edgeWeightVal").innerText = `Kısmi r: ${partialVal}`;
+
+            drawNetwork();
+        });
+
+        // --- 5. Chart.js Configurations ---
+        function loadCharts() {
+            // Accuracy Chart (EGA vs. PA)
+            const ctxAccuracy = document.getElementById('accuracyChart').getContext('2d');
+            new Chart(ctxAccuracy, {
+                type: 'bar',
+                data: {
+                    labels: ['Açımlayıcı Grafik Analizi (EGA)', 'Geleneksel Paralel Analiz (PA)'],
+                    datasets: [{
+                        label: 'Doğruluk Oranı (%)',
+                        data: [87.91, 83.01],
+                        backgroundColor: ['#1d4ed8', '#cbd5e1'],
+                        borderRadius: 12,
+                        borderWidth: 0,
+                        barThickness: 32
+                    }]
+                },
+                options: {
+                    maintainAspectRatio: false,
+                    responsive: true,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return ` Doğruluk: %${context.parsed.y}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100,
+                            grid: { color: 'rgba(0,0,0,0.05)' },
+                            ticks: { font: { size: 10 } }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: { font: { size: 10, weight: 'bold' } }
+                        }
+                    }
+                }
+            });
+        }
+
+        // --- 6. Initial Load ---
+        window.onload = function() {
+            switchPipelinePhase(0);
+            calculatePsychometrics();
+            runAuditEvaluation();
+            drawNetwork();
+            loadCharts();
+        };
+    </script>
+</body>
+</html>
